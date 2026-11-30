@@ -1,0 +1,16 @@
+velocity_smoother:
+  ros__parameters:
+    use_sim_time: False
+    smoothing_frequency: 20.0
+    scale_velocities: False
+    feedback: "OPEN_LOOP"
+    max_velocity: [0.4, 0.0, 1.5]
+    min_velocity: [-0.2, 0.0, -1.5]
+    max_accel: [1.2, 0.0, 1.5]     # 与 MPPI ax_max/az_max 对齐
+    max_decel: [-1.5, 0.0, -1.5]
+    odom_topic: odom_combined
+    odom_duration: 0.1
+    deadband_velocity: [0.02, 0.0, 0.02]
+    velocity_timeout: 1.0
+
+collision_monitor:

@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "project": "wheeltec-patrol",
+  "updated": "2026-11-14",
+  "phase": "导航调优期",
+  "version": "0.2.0",
+  "runtime": {
+    "os": "Ubuntu 24.04 + ROS 2 Jazzy",
+    "host": "Raspberry Pi 192.168.1.101",
+    "workspace": "/home/gdut/ros2_ws",
+    "web": "http://192.168.1.101:8080/",
+    "active_map": "my_map_20260922",
+    "car_mode": "s_series_diff",
+    "robot_radius_m": 0.35,
+    "relocalization_laser_offset": [0.3425, 0.0],
+    "services": ["wheeltec-patrol.service", "wheeltec-navigation.service", "wheeltec-cbgl.service", "wheeltec-stack-boot.service"]
+  },
+  "dev": {
+    "os": "Windows",
+    "workspace": "C:/Users/46513/Desktop/ros2_ws",
+    "role": "镜像，可能滞后"
+  },
+  "code_baseline": {
+    "source": "car",
+    "host": "gdut@192.168.1.101",
+    "workspace": "/home/gdut/ros2_ws",
+    "snapshot": "pm/.car/manifest.json",
+    "synced": "2026-11-13"
+  },
+  "focus": [
+    "到点附近导航优化（最后 1 m 减速、对朝向、避免反复修角）",
+    "障碍物附近导航优化（净空、绕行、恢复动作配合）",
+    "DWB 参数精调（振荡/到点/窄道）",
+    "特殊停车点（初始点/卸货点）与货物计数流程",
+    "Web 地图降噪与美化"
+  ],
+  "active_tasks": ["T-001", "T-017", "T-021", "T-023", "T-024", "T-051", "T-052", "T-053", "T-054"],
+  "risks": [
+    "网页取消不是硬件急停，必须保留实体急停",
+    "robot_radius_m 默认 0.22 小于真车内切半径 0.30",
+    "读取损坏的 patrol_missions.json 会静默变成空列表"
+  ],
+  "docs": {
+    "state_card": "pm/00-状态.md",
+    "code_map": "pm/10-代码地图.md",
+    "architecture": "pm/20-系统架构.md",
+    "interfaces": "pm/30-数据与接口.md",
+    "decisions": "pm/40-决策记录.md",
+    "tasks": "pm/50-任务清单.md",
+    "ops": "pm/60-运维手册.md",
+    "collab": "pm/70-协作规范.md",
+    "logs": "pm/80-日志/"
+  }
+}

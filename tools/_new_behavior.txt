@@ -1,0 +1,24 @@
+behavior_server:
+  ros__parameters:
+    costmap_topic: local_costmap/costmap_raw
+    footprint_topic: local_costmap/published_footprint
+    cycle_frequency: 10.0
+    behavior_plugins: ["spin", "backup", "drive_on_heading", "wait"]
+    spin:
+      plugin: "nav2_behaviors/Spin"
+    backup:
+      plugin: "nav2_behaviors/BackUp"
+    drive_on_heading:
+      plugin: "nav2_behaviors/DriveOnHeading"
+    wait:
+      plugin: "nav2_behaviors/Wait"
+    global_frame: map
+    robot_base_frame: base_footprint
+    transform_tolerance: 0.2
+    use_sim_time: False
+    simulate_ahead_time: 1.5   # 2026-11-13 调参：2.0 -> 1.5
+    max_rotational_vel: 0.9    # 2026-11-13 调参：0.3 -> 0.9（恢复旋转别拖）
+    min_rotational_vel: 0.2    # 2026-11-13 调参：0.05 -> 0.2
+    rotational_acc_lim: 1.5    # 2026-11-13 调参：0.3 -> 1.5
+    # backup 保留：默认导航 BT 的恢复分支调用 BackUp，删掉会让恢复直接失败。
+    # 本车雷达只有前向约 160°，后退属盲动——真车测试时后方必须留人。
