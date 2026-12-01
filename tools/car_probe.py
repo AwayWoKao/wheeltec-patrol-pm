@@ -13,10 +13,10 @@ ROOT = "/home/gdut/ros2_ws"
 SRC = os.path.join(ROOT, "src")
 SKIP = {"__pycache__", ".git", "build", "install", "log", ".pytest_cache"}
 TEXT_EXT = {".py", ".js", ".html", ".css", ".xml", ".md", ".cfg", ".txt", ".yaml"}
-TREES = ["wheeltec_patrol", "cbgl_ros2", "wheeltec_mapping_bringup", "my_laser_filter",
+TREES = ["gdut_patrol", "cbgl_ros2", "wheeltec_mapping_bringup", "my_laser_filter",
          "wheeltec_robot_nav2", "turn_on_wheeltec_robot", "wheeltec_robot_slam", "interfaces"]
 OWN = [
-    "wheeltec_patrol", "cbgl_ros2", "nav2_waypoint_cycle", "interfaces",
+    "gdut_patrol", "cbgl_ros2", "nav2_waypoint_cycle", "interfaces",
     "simple_follower_ros2", "auto_recharge_ros2", "stepper_arm", "qt_ros_test",
     "largemodel", "ollama_ros_chat-ros2", "tts_make_ros2", "wheeltec_mic_aiui",
     "turn_on_wheeltec_robot", "wheeltec_robot_nav2", "wheeltec_multi",
@@ -140,7 +140,7 @@ meta = {
     "workspace": ROOT,
     "src_dirs": len(dirs_out),
     "pkg_total": total_pkgs,
-    "service": run("systemctl --user is-active wheeltec-patrol.service"),
+    "service": run("systemctl --user is-active gdut-patrol.service"),
     "install_mtime": time.strftime("%Y-%m-%d %H:%M", time.localtime(os.path.getmtime(install_dir)))
     if os.path.exists(install_dir) else "-",
     "git": run("git status --short 2>&1 | head -3"),

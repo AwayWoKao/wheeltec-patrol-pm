@@ -54,7 +54,7 @@ FRESH_DEFAULT = 90
 MANIFEST_MAX_AGE_H = 72
 
 OWN = {
-    "wheeltec_patrol": "主包：巡逻/Web/工位/BLE",
+    "gdut_patrol": "主包：巡逻/Web/工位/BLE",
     "cbgl_ros2": "全局重定位 C++",
     "nav2_waypoint_cycle": "早期航点循环",
     "interfaces": "自定义接口",

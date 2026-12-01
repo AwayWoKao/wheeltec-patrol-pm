@@ -46,7 +46,7 @@
 ## 3. 硬约束
 
 - 文档以代码为准；冲突时改文档，不为了凑文档改代码。
-- 不写 Web Token、密码、AI Key、真实邮箱、他人隐私。密码只存在树莓派 `/home/gdut/.config/wheeltec_patrol.env`（权限 600）。
+- 不写 Web Token、密码、AI Key、真实邮箱、他人隐私。密码只存在树莓派 `/home/gdut/.config/gdut_patrol.env`（权限 600）。
 - 日志只追加：不改历史条目，被推翻的结论写「更正」并回改专题文档。
 - 自动区（`<!-- AUTO:BEGIN -->`…`<!-- AUTO:END -->`）只能由 `pm.py map` 写。
 - git 只做到 `commit`，`push` 由本人执行；不代推、不主动问推送。

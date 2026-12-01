@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "project": "wheeltec-patrol",
+  "project": "gdut-patrol",
   "updated": "2026-11-14",
   "phase": "导航调优期",
   "version": "0.2.0",
@@ -13,7 +13,7 @@
     "car_mode": "s_series_diff",
     "robot_radius_m": 0.35,
     "relocalization_laser_offset": [0.3425, 0.0],
-    "services": ["wheeltec-patrol.service", "wheeltec-navigation.service", "wheeltec-cbgl.service", "wheeltec-stack-boot.service"]
+    "services": ["gdut-patrol.service", "gdut-navigation.service", "gdut-cbgl.service", "gdut-stack-boot.service"]
   },
   "dev": {
     "os": "Windows",
