@@ -1,12 +1,12 @@
 {
  "meta": {
   "host": "gdut",
-  "time": "2026-11-23 21:56:04",
+  "time": "2026-12-06 13:09:45",
   "workspace": "/home/gdut/ros2_ws",
   "src_dirs": 43,
   "pkg_total": 100,
   "service": "active",
-  "install_mtime": "2026-11-16 21:45",
+  "install_mtime": "2026-11-30 22:09",
   "git": "fatal: not a git repository (or any of the parent directories): .git"
  },
  "dirs": [
@@ -37,6 +37,13 @@
    "py": 3,
    "cpp": 1,
    "latest": "2026-07-10"
+  },
+  {
+   "name": "gdut_patrol",
+   "pkgs": 1,
+   "py": 38,
+   "cpp": 0,
+   "latest": "2026-12-03"
   },
   {
    "name": "interfaces",
@@ -228,13 +235,6 @@
    "latest": "2026-07-10"
   },
   {
-   "name": "wheeltec_patrol",
-   "pkgs": 1,
-   "py": 35,
-   "cpp": 0,
-   "latest": "2026-11-21"
-  },
-  {
    "name": "wheeltec_radar",
    "pkgs": 1,
    "py": 3,
@@ -267,7 +267,7 @@
    "pkgs": 1,
    "py": 7,
    "cpp": 0,
-   "latest": "2026-11-17"
+   "latest": "2026-12-01"
   },
   {
    "name": "wheeltec_robot_rrt2",
@@ -295,7 +295,7 @@
    "pkgs": 1,
    "py": 0,
    "cpp": 0,
-   "latest": "2026-09-10"
+   "latest": "2026-11-30"
   },
   {
    "name": "wheeltec_rrt_msg",
@@ -314,18 +314,18 @@
  ],
  "own": [
   {
-   "top": "wheeltec_patrol",
+   "top": "gdut_patrol",
    "packages": [
     {
-     "name": "wheeltec_patrol",
+     "name": "gdut_patrol",
      "build": "ament_python",
      "entries": [
-      "patrol_server -> wheeltec_patrol.patrol_node:main"
+      "patrol_server -> gdut_patrol.patrol_node:main"
      ],
      "launches": [
       "patrol.launch.py"
      ],
-     "tests": 15
+     "tests": 16
     }
    ]
   },
@@ -715,341 +715,365 @@
   }
  ],
  "trees": {
-  "wheeltec_patrol": [
+  "gdut_patrol": [
    {
     "path": "README.md",
-    "size": 41798,
-    "mtime": "2026-10-25 15:59",
-    "sha256": "2fd9588245626ca54f9fd0c0e38072e2f3f85c12113bf42a825fea803cb2239c"
+    "size": 41718,
+    "mtime": "2026-11-30 22:05",
+    "sha256": "d865839160516f99fec1b5609b60ed297b80a258d9441670c0bd8d237599fde1"
    },
    {
     "path": "package.xml",
-    "size": 784,
-    "mtime": "2026-07-27 21:52",
-    "sha256": "26f19757294d115bf466244f141f0e0d7f8fd64a7a76d3dc291eed428ada2d83"
+    "size": 821,
+    "mtime": "2026-12-01 18:26",
+    "sha256": "d85ffb4ee8aeabd65ee612560ae6ddf2bc6512df0e4b7985654990e0853bab0a"
    },
    {
     "path": "setup.cfg",
-    "size": 99,
-    "mtime": "2026-07-27 20:01",
-    "sha256": "db433a377b5ab1e4e3a36570c4259862ae4798263b9e87d495b394f8d7932c3a"
+    "size": 91,
+    "mtime": "2026-11-30 22:05",
+    "sha256": "ef6f81e39ab021a9aa769783140226d9a3a9a862c92830fec876c76e7f6d63e5"
    },
    {
     "path": "setup.py",
-    "size": 897,
-    "mtime": "2026-07-30 20:35",
-    "sha256": "92cdae7b33bebe24a03b4d0736f456135ebb2d304e5da22f8e59edba7cc0c382"
+    "size": 960,
+    "mtime": "2026-12-01 18:26",
+    "sha256": "f34ec1ef85d5639e4c722814173cd7b0abf5925d0e8c51a05d5ebab4960a70f8"
    },
    {
     "path": "使用说明.md",
-    "size": 20000,
-    "mtime": "2026-09-20 15:55",
-    "sha256": "59e49cd4cc2c4750c1964868d7ba75de4de34095cee50c36abd9736e57a7768c"
+    "size": 19940,
+    "mtime": "2026-11-30 22:05",
+    "sha256": "441520e666abe79d50cab88e871da44a6f778d7ccd1e29dfcf2c12f9dd298aa2"
    },
    {
     "path": "launch/patrol.launch.py",
-    "size": 1383,
-    "mtime": "2026-07-30 20:35",
-    "sha256": "0c5335c7908610813907eaf5f016f141ea80667e1b0526466ced1f31b03f1ba6"
+    "size": 1375,
+    "mtime": "2026-11-30 22:05",
+    "sha256": "5494d1d07f93d16f83b64164b0356e5cf314e29cf40a164590a4f47066e21d11"
    },
    {
-    "path": "wheeltec_patrol/station_scheduler.py",
-    "size": 28028,
-    "mtime": "2026-11-18 21:34",
-    "sha256": "23fb12222da4f5dea610af1b267baee92ca067c2df35cfe288258d51707d1b72"
-   },
-   {
-    "path": "wheeltec_patrol/auth.py",
-    "size": 14752,
-    "mtime": "2026-09-29 20:51",
-    "sha256": "ab6b3d55c8867f9e82fdfc7431bdb4c1d7e41b40a31c377d0576bbcef0da40bc"
-   },
-   {
-    "path": "wheeltec_patrol/relocalization.py",
-    "size": 104252,
-    "mtime": "2026-11-17 16:14",
-    "sha256": "25ad24f4d7ef8fb3877434c87a48474275ddb675a1efaab67ecc05410826e163"
-   },
-   {
-    "path": "wheeltec_patrol/map_store.py",
-    "size": 16613,
-    "mtime": "2026-11-18 14:04",
-    "sha256": "7147be37a345236a3dfb63f98a6562eacf391895c165abc1ffcf2a62a7cc0f9f"
-   },
-   {
-    "path": "wheeltec_patrol/map_saver.py",
-    "size": 2610,
-    "mtime": "2026-09-08 18:46",
-    "sha256": "773ff739432447027e512fd50a9e51055f95c743025ab8f635108373e29957f7"
-   },
-   {
-    "path": "wheeltec_patrol/map_preview.py",
-    "size": 3658,
-    "mtime": "2026-11-18 21:22",
-    "sha256": "1ef7c2b1b3194f38cc0183ce4335141541c8ff65ca84cd54db76f8acd70435b3"
-   },
-   {
-    "path": "wheeltec_patrol/__init__.py",
-    "size": 31,
-    "mtime": "2026-07-27 20:01",
-    "sha256": "fd0b215173bd871c542a9e7a4fac1f3b4f7be4ae32b50fb5862cc71cc6130bb2"
-   },
-   {
-    "path": "wheeltec_patrol/escape.py",
-    "size": 1836,
-    "mtime": "2026-11-15 14:35",
-    "sha256": "1c8df871a4b5432489616d34c157ec6e6205ff6323561a90b1d434bc31f8b1ed"
-   },
-   {
-    "path": "wheeltec_patrol/stations.py",
-    "size": 15626,
-    "mtime": "2026-09-29 20:34",
-    "sha256": "8b9ae8b211a2d7733727cd7a5d220aa42ae5f547f2f11281ed116463d643a6c8"
-   },
-   {
-    "path": "wheeltec_patrol/alignment.py",
-    "size": 462,
-    "mtime": "2026-11-17 16:30",
-    "sha256": "c2e747a75d01dc5c3fb9beb569e418e9012f23efc370814d0f96d1200642c93c"
-   },
-   {
-    "path": "wheeltec_patrol/localization_check.py",
-    "size": 24610,
-    "mtime": "2026-11-13 20:33",
-    "sha256": "4cc6a98d8969ab709c62582f89a2573041ddf47b74fdbde88a7186f32bef3f9f"
-   },
-   {
-    "path": "wheeltec_patrol/gap.py",
-    "size": 3903,
-    "mtime": "2026-11-15 13:50",
-    "sha256": "5b5d7223afa8feaf4efb68d1e615e94d0d2adc336235ac1b2b23092b28ecf72b"
-   },
-   {
-    "path": "wheeltec_patrol/runtime.py",
-    "size": 15355,
-    "mtime": "2026-11-18 21:34",
-    "sha256": "24e334773cfda1884cfe20f7d376b3d168315b4b68adee2a43a37958d1faa0e8"
-   },
-   {
-    "path": "wheeltec_patrol/patrol_node.py",
-    "size": 134795,
-    "mtime": "2026-11-21 11:19",
-    "sha256": "efe31da1be644d1e195f71da534f6aa8330ce54f8068f9c657fd238a6330a55e"
-   },
-   {
-    "path": "wheeltec_patrol/web_server.py",
-    "size": 25248,
-    "mtime": "2026-11-20 17:03",
-    "sha256": "47334dfabbc998bc93bc0b568790da4d7609d4c11084cff18d4663120ad53572"
-   },
-   {
-    "path": "wheeltec_patrol/panel_auth.py",
-    "size": 2107,
-    "mtime": "2026-11-18 14:56",
-    "sha256": "bef8971596f38390a532313c8e3ad80c94485899e300befd58956c147db4681e"
-   },
-   {
-    "path": "wheeltec_patrol/stack_manager.py",
-    "size": 14359,
-    "mtime": "2026-09-29 20:38",
-    "sha256": "5e5e8101d760f856e1a042e65fb8ee194e940807ce51cf917dbf5f2b4bf52b83"
-   },
-   {
-    "path": "wheeltec_patrol/ble_goto.py",
-    "size": 10913,
-    "mtime": "2026-08-01 11:39",
-    "sha256": "f45278ca80d82bc92ae9854fe1e44b6f7988d27997e926a597319b4d88aa49cb"
+    "path": "config/pickup-camera.yaml",
+    "size": 350,
+    "mtime": "2026-12-01 18:26",
+    "sha256": "4975c2da6e357b9683a2f168a8ec88510bf8e4234ef490d0fc9959512a3e39c5"
    },
    {
     "path": "test/test_panel_auth.py",
-    "size": 670,
-    "mtime": "2026-11-18 14:56",
-    "sha256": "1a05df660424ada28af3c1659cfd6adf280ccb1dbad65b25a1b6d7367b9bfb02"
+    "size": 666,
+    "mtime": "2026-11-30 22:05",
+    "sha256": "b22b8c6c2687d1716c5ffa891d0e01f29003fb1a62a12d5c972d9af35778254e"
    },
    {
     "path": "test/test_map_store.py",
-    "size": 7205,
-    "mtime": "2026-11-18 13:52",
-    "sha256": "20ef983fc6f50f8ef8b5d58ccf295cbf6fb58c55ed24ac587ccfb4e07bfcc9e1"
+    "size": 7197,
+    "mtime": "2026-11-30 22:05",
+    "sha256": "59010b8555a159090d40728c5ad4c636e8b9fe4789fc76f3088259a4fd4a26ae"
    },
    {
     "path": "test/test_relocalization.py",
-    "size": 84773,
-    "mtime": "2026-11-13 21:08",
-    "sha256": "2005337320994cd743da1119801c3cdc1c26b4de9e05d2dc5ac7b8732f9bb86b"
+    "size": 84761,
+    "mtime": "2026-11-30 22:05",
+    "sha256": "85be54869308e95f9a0556911df11729d6ee6dd0444feff6391b2e3c8a1aff88"
    },
    {
     "path": "test/test_auth_login.py",
-    "size": 7083,
-    "mtime": "2026-09-20 14:58",
-    "sha256": "04b41c12545f3f0963f763c8f0973d06e184b96c20bf95d03ced9b250ed9a6f4"
+    "size": 7075,
+    "mtime": "2026-11-30 22:05",
+    "sha256": "4696f39ba13c9f640feaf79ef0100a9c01f6dfa50937a8d361c6e987f29942ff"
    },
    {
     "path": "test/test_station_web.py",
-    "size": 15623,
-    "mtime": "2026-09-29 20:53",
-    "sha256": "b40e9dce35cf535c720ce8e9b151e57e4d553efae6b128323fe0ac3b74847aa0"
+    "size": 15611,
+    "mtime": "2026-11-30 22:05",
+    "sha256": "c9cd4e748aec9f02d701c642641b4350fd54be10f9bb049dcf5e96ef3ba57be1"
    },
    {
     "path": "test/test_runtime.py",
-    "size": 5712,
-    "mtime": "2026-11-18 21:34",
-    "sha256": "7b9601d26dcbcb077029ec1933d2ee8bd049d2aa7aa980b340fdf82bebede03f"
+    "size": 7629,
+    "mtime": "2026-12-01 19:00",
+    "sha256": "e11a44ac85ad97e250a37af8ac3acb22683b744d913a891706de6832ff573206"
    },
    {
     "path": "test/test_web_server.py",
-    "size": 13815,
-    "mtime": "2026-10-15 15:40",
-    "sha256": "b1a1c57dffcc9b3dfffd63179f9122e465fbbf14d2f87a011779f122d3468b10"
+    "size": 14930,
+    "mtime": "2026-12-01 18:26",
+    "sha256": "c14b35b2520be019f034c9396fa682f562ea17792a04284f15757ff6efdb8926"
    },
    {
     "path": "test/test_patrol_node.py",
-    "size": 16039,
-    "mtime": "2026-11-13 21:02",
-    "sha256": "c62a5a6fb1aaa66280dd870ca6009a9078003dd56504bc8d4fa4536c225f1d43"
+    "size": 18368,
+    "mtime": "2026-12-01 19:34",
+    "sha256": "e50b395910d9cfd754c47ddda50c9cc52e73853c5380d3595e55855b6b5510c5"
    },
    {
     "path": "test/test_alignment.py",
-    "size": 954,
-    "mtime": "2026-11-17 16:31",
-    "sha256": "e6cd177c820bd8df209eeb84a3efa045f4757cb9b6eebaf98995cb020917cdc4"
+    "size": 950,
+    "mtime": "2026-11-30 22:05",
+    "sha256": "90680ad92c21eb6a04e980deb734c5fd368aaa8ddb57e6c0a86c3fb617052131"
    },
    {
     "path": "test/test_station_scheduler.py",
-    "size": 19477,
-    "mtime": "2026-09-29 20:38",
-    "sha256": "4925fd443d76826dfa22bf2b4394ad42cf2cf3466b96e5818f2c5f5194db7bd4"
+    "size": 22866,
+    "mtime": "2026-12-01 19:34",
+    "sha256": "f03610b7c203bc54fa09cfdfe39b42a11c74db83d4643fa7d6fe734b90401df2"
    },
    {
     "path": "test/test_escape.py",
-    "size": 1280,
-    "mtime": "2026-11-15 14:36",
-    "sha256": "d40b49f72ae3ccfbb22cc0422b48e2ecdaa4cd11e803d84e9c0ae6cbf50e8013"
+    "size": 1276,
+    "mtime": "2026-11-30 22:05",
+    "sha256": "06a17470a69d7bef740629199e1ec5438ff3680ffaf4479928007878173c01eb"
    },
    {
     "path": "test/test_stack_manager.py",
-    "size": 6373,
-    "mtime": "2026-09-09 21:14",
-    "sha256": "a889090d3241cd94e75bcbf7bfdc2e9e46b1478c86f76d84b0533e5c33792121"
+    "size": 6365,
+    "mtime": "2026-11-30 22:05",
+    "sha256": "17b2b626d53be19c03800f2ce35932385526a6f7628e9056aed2e593fa9a957c"
    },
    {
     "path": "test/test_station_store.py",
-    "size": 11111,
-    "mtime": "2026-09-29 20:33",
-    "sha256": "ad368016eb4212030687cd3d30eefa09243d4ac5bbe0eab4916774c2ff852818"
+    "size": 11103,
+    "mtime": "2026-11-30 22:05",
+    "sha256": "5e3f3eff8f78ecb2f8bb6320ae37e65c00cd04e2adc7ebf12ef56e64ba1154cc"
    },
    {
     "path": "test/test_gap.py",
-    "size": 2445,
-    "mtime": "2026-11-15 13:51",
-    "sha256": "eaa7d13cc6a4d8cadf70279327a353641c86e1680b0641551b66a8a1ef3a84eb"
+    "size": 2441,
+    "mtime": "2026-11-30 22:05",
+    "sha256": "7ad8ddc9c9d8dbbab65f11e099f0528aeed01469539f3c144ae6ab942af6f406"
    },
    {
     "path": "test/test_localization_check.py",
-    "size": 13760,
-    "mtime": "2026-09-20 16:16",
-    "sha256": "14d3d91af80fbc8d8957ac02a123a137a58406635322a042a28ae3ede695cb56"
+    "size": 13756,
+    "mtime": "2026-11-30 22:05",
+    "sha256": "e89002dbf4ac11ae2a6ec24a115b04050139460e20ac70d5cf97f9b11296ff30"
+   },
+   {
+    "path": "test/test_pickup_qr.py",
+    "size": 4140,
+    "mtime": "2026-12-03 15:20",
+    "sha256": "2a9ddebd956d71d98d69093c51345e6ee921e1546c9f5a700017ea5fff069a55"
+   },
+   {
+    "path": "gdut_patrol/station_scheduler.py",
+    "size": 29427,
+    "mtime": "2026-12-01 19:34",
+    "sha256": "54cb792e070bd13f8dc02407fb32f7b0450bb37d2c35fb0b26611382fa33ab21"
+   },
+   {
+    "path": "gdut_patrol/auth.py",
+    "size": 14736,
+    "mtime": "2026-11-30 22:05",
+    "sha256": "df082b1dfb5ec261d6821636b771416978e47521f5c07d381cf2429b2b5e5529"
+   },
+   {
+    "path": "gdut_patrol/relocalization.py",
+    "size": 104252,
+    "mtime": "2026-11-30 22:05",
+    "sha256": "25ad24f4d7ef8fb3877434c87a48474275ddb675a1efaab67ecc05410826e163"
+   },
+   {
+    "path": "gdut_patrol/map_store.py",
+    "size": 16613,
+    "mtime": "2026-11-30 22:05",
+    "sha256": "7147be37a345236a3dfb63f98a6562eacf391895c165abc1ffcf2a62a7cc0f9f"
+   },
+   {
+    "path": "gdut_patrol/map_saver.py",
+    "size": 2610,
+    "mtime": "2026-11-30 22:05",
+    "sha256": "773ff739432447027e512fd50a9e51055f95c743025ab8f635108373e29957f7"
+   },
+   {
+    "path": "gdut_patrol/map_preview.py",
+    "size": 3658,
+    "mtime": "2026-11-30 22:05",
+    "sha256": "1ef7c2b1b3194f38cc0183ce4335141541c8ff65ca84cd54db76f8acd70435b3"
+   },
+   {
+    "path": "gdut_patrol/pickup_qr_preview.py",
+    "size": 3455,
+    "mtime": "2026-12-01 19:34",
+    "sha256": "66239cecdaa718a747eee7a383b48af6e9774f4955008a6a93f5d269db1b70dd"
+   },
+   {
+    "path": "gdut_patrol/__init__.py",
+    "size": 27,
+    "mtime": "2026-11-30 22:05",
+    "sha256": "089a1aec584d2c8c267273762ae583e46898f0f04ba29e734a210f101f3a92eb"
+   },
+   {
+    "path": "gdut_patrol/escape.py",
+    "size": 1836,
+    "mtime": "2026-11-30 22:05",
+    "sha256": "1c8df871a4b5432489616d34c157ec6e6205ff6323561a90b1d434bc31f8b1ed"
+   },
+   {
+    "path": "gdut_patrol/stations.py",
+    "size": 15626,
+    "mtime": "2026-11-30 22:05",
+    "sha256": "8b9ae8b211a2d7733727cd7a5d220aa42ae5f547f2f11281ed116463d643a6c8"
+   },
+   {
+    "path": "gdut_patrol/alignment.py",
+    "size": 462,
+    "mtime": "2026-11-30 22:05",
+    "sha256": "c2e747a75d01dc5c3fb9beb569e418e9012f23efc370814d0f96d1200642c93c"
+   },
+   {
+    "path": "gdut_patrol/localization_check.py",
+    "size": 24610,
+    "mtime": "2026-11-30 22:05",
+    "sha256": "4cc6a98d8969ab709c62582f89a2573041ddf47b74fdbde88a7186f32bef3f9f"
+   },
+   {
+    "path": "gdut_patrol/gap.py",
+    "size": 3903,
+    "mtime": "2026-11-30 22:05",
+    "sha256": "5b5d7223afa8feaf4efb68d1e615e94d0d2adc336235ac1b2b23092b28ecf72b"
+   },
+   {
+    "path": "gdut_patrol/runtime.py",
+    "size": 17486,
+    "mtime": "2026-12-01 19:34",
+    "sha256": "a693767f06ae5b4c13fb552aba41b71c55aaac9b2e38f22bbf04e5973c6c3fc7"
+   },
+   {
+    "path": "gdut_patrol/patrol_node.py",
+    "size": 142491,
+    "mtime": "2026-12-01 19:34",
+    "sha256": "810fda5c58d6e9e28fe0922b47e5ab599e2883b53c7110579de3a9dabe70427e"
+   },
+   {
+    "path": "gdut_patrol/pickup_qr.py",
+    "size": 7599,
+    "mtime": "2026-12-03 15:20",
+    "sha256": "c097ba1404082ffb7c667035870f440a79ae5ed4bcb123c4c1982553d3c8242f"
+   },
+   {
+    "path": "gdut_patrol/web_server.py",
+    "size": 25633,
+    "mtime": "2026-12-01 18:26",
+    "sha256": "87697379d0ed83491b92dc0413458571961b11deb1293421ba5c2f45a7d1f97b"
+   },
+   {
+    "path": "gdut_patrol/panel_auth.py",
+    "size": 2103,
+    "mtime": "2026-11-30 22:05",
+    "sha256": "533adc1260e70e3090c400df6ffbb7571ab854f08a921325b93d751d683f2110"
+   },
+   {
+    "path": "gdut_patrol/stack_manager.py",
+    "size": 14347,
+    "mtime": "2026-11-30 22:05",
+    "sha256": "0730730da697a7eede78f2baf755f4240dc093ffb690749733f83346ed5b83d2"
+   },
+   {
+    "path": "gdut_patrol/ble_goto.py",
+    "size": 10897,
+    "mtime": "2026-11-30 22:05",
+    "sha256": "0b88391f2bdc1ea102cd1ff8943896d3bb8a592be617f027c865bf2cf0969529"
    },
    {
     "path": "web/station.html",
     "size": 3003,
-    "mtime": "2026-11-20 16:21",
+    "mtime": "2026-11-30 22:05",
     "sha256": "235735def9c7899475f320a4c0e6a727bcbfd050071125630f8e97778f4ff643"
    },
    {
     "path": "web/app.js",
-    "size": 49759,
-    "mtime": "2026-11-20 16:21",
-    "sha256": "9d607a9af2522471b0599e9d4b523be586f94a9edfb17ed099266ed0d19f644f"
+    "size": 50010,
+    "mtime": "2026-12-01 19:34",
+    "sha256": "300bd3054284d6af275c0d5fa5d323504f4caf89df0a5da25f85ad93c573d8d9"
    },
    {
     "path": "web/panel.html",
-    "size": 2859,
-    "mtime": "2026-11-20 16:21",
-    "sha256": "a3245920c2d6792623f9bb6cda7c790182890bbc1df8c49bcf8a6e4f4c825dc8"
+    "size": 3215,
+    "mtime": "2026-12-03 15:20",
+    "sha256": "e5b62426e3b015f1c29344efcd471eb77f4cd3b66941bc036f70ed2b6a3ce5aa"
    },
    {
     "path": "web/admin.css",
     "size": 8395,
-    "mtime": "2026-11-20 16:23",
+    "mtime": "2026-11-30 22:05",
     "sha256": "e3fe87957f5d50a0aff260929f7143a7b1ab8f83b1b3be4d77b2628bf4a5e7b4"
    },
    {
     "path": "web/settings.css",
     "size": 5434,
-    "mtime": "2026-11-20 16:21",
+    "mtime": "2026-11-30 22:05",
     "sha256": "8bf04b3c2b15667f8456101681390b706bbfa2a455b49f2543705d92df465028"
    },
    {
     "path": "web/panel.css",
-    "size": 4625,
-    "mtime": "2026-11-20 16:21",
-    "sha256": "aeb5424ea216f895460f9599374404541dd1ebb86a2dad8cfc8a2d0408ae4096"
+    "size": 5541,
+    "mtime": "2026-12-03 15:20",
+    "sha256": "75c9f95f5920460b8579eae98a3f6cb309e915f75cc49a4791095b72a0033de0"
    },
    {
     "path": "web/styles.css",
     "size": 19113,
-    "mtime": "2026-11-20 16:21",
+    "mtime": "2026-11-30 22:05",
     "sha256": "873266bc9f0ac4750d5e0162432e721fcfdc7fac17aeb3a8f15e97b560304e94"
    },
    {
     "path": "web/settings.html",
-    "size": 6312,
-    "mtime": "2026-11-20 16:40",
-    "sha256": "c404901865165d862334e944717daed2a1cafc802900821d4cb74a8995d7062b"
+    "size": 6523,
+    "mtime": "2026-12-01 19:00",
+    "sha256": "6b0f3bb10655fb9b9e7edae64630bd2dd8e7f37bc7f4260740b78ac7612a9362"
    },
    {
     "path": "web/mapping.html",
     "size": 1976,
-    "mtime": "2026-11-20 16:21",
+    "mtime": "2026-11-30 22:05",
     "sha256": "685bca7efc3b8772628d0eed838efe8248de825ef7635876d500b4b7a30d1a9c"
    },
    {
     "path": "web/mapping.js",
     "size": 7558,
-    "mtime": "2026-11-20 16:21",
+    "mtime": "2026-11-30 22:05",
     "sha256": "fd4d0df12392edcf58bd1b3699f47acfd7f226a1bef87270480486fca705287d"
    },
    {
     "path": "web/settings.js",
-    "size": 29781,
-    "mtime": "2026-11-20 16:30",
-    "sha256": "94ab42148d39f86d43e509b2177245ac4965fb117eac2251a20989073c7ffae2"
+    "size": 30585,
+    "mtime": "2026-12-01 19:00",
+    "sha256": "435dd7893721e3138e7c515c59aa61eddf3d7fb9926b251212cc29318fad708d"
    },
    {
     "path": "web/mapping.css",
     "size": 3155,
-    "mtime": "2026-11-20 16:21",
+    "mtime": "2026-11-30 22:05",
     "sha256": "084d7141b6c1e2217e2b034b75785888faf8851edc64c2a628ba3cd3c5436184"
    },
    {
     "path": "web/panel.js",
-    "size": 11675,
-    "mtime": "2026-11-20 16:21",
-    "sha256": "10dbee6e461eb5d4f9dbb3ae09d8bcb195f6601ee042cc79a5198fe35d0af70e"
+    "size": 13684,
+    "mtime": "2026-12-03 15:20",
+    "sha256": "f030de3e711a10a8ff0b0f167706c9679498cc7bfd871fb6c786914467f5be47"
    },
    {
     "path": "web/bento.css",
     "size": 6245,
-    "mtime": "2026-11-20 16:40",
+    "mtime": "2026-11-30 22:05",
     "sha256": "5c484e57a67db0969b72c6ed8da7c96e5647b58ce67e3fdfe566eec184504ef3"
    },
    {
     "path": "web/index.html",
     "size": 11190,
-    "mtime": "2026-11-20 16:40",
+    "mtime": "2026-11-30 22:05",
     "sha256": "b917a0b7d42e5acc3247b661a8ae89386c4c1b857be7e1442d42dc23487e92fe"
    },
    {
     "path": "web/station.js",
     "size": 11644,
-    "mtime": "2026-11-20 16:21",
+    "mtime": "2026-11-30 22:05",
     "sha256": "5e9f225d9441bdd865db42ecb392916d18b2dedc64938af908d06c8345c9f266"
    },
    {
     "path": "web/station.css",
     "size": 5276,
-    "mtime": "2026-11-20 16:21",
+    "mtime": "2026-11-30 22:05",
     "sha256": "07bd109f60508bceba61857863fe7f9009640df78a7793ed5bef05cc17979f2f"
    }
   ],
@@ -1326,9 +1350,9 @@
    },
    {
     "path": "param/wheeltec_params/param_s_series_diff.yaml",
-    "size": 21096,
-    "mtime": "2026-11-17 16:59",
-    "sha256": "69adfb89cb8c739b927d7d80e5b5af1c5af89623d81a309e0e84060437849d7d"
+    "size": 21192,
+    "mtime": "2026-12-01 17:47",
+    "sha256": "e01020cca44b93443a230eba805643376706a6c1e301bc70012680fb08359832"
    },
    {
     "path": "param/wheeltec_params/param_R550A_PLUS_diff_arm.yaml",
